@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gitsirop.github.io/premium-watches-case-study/sitemap.xml

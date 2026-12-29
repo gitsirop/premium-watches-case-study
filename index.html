@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#202722">
+  <meta name="description" content="Premium Watches — концептуальная интерактивная 3D-презентация механических часов. Процедурная модель на Three.js, шесть сцен, анимация разборки и адаптивный интерфейс.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="googlebot" content="index,follow,max-image-preview:large">
+  
+  <link rel="canonical" href="https://gitsirop.github.io/premium-watches-case-study/">
+  <link rel="preload" href="assets/fonts/cormorant-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-600-cyr.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/images/desktop-overview.webp" fetchpriority="high">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Premium Watches — Case Study">
+  <meta property="og:title" content="Premium Watches — время, собранное в коде">
+  <meta property="og:description" content="История создания интерактивной 3D-презентации механических часов: от концепции до процедурной модели, анимаций и оптимизации.">
+  <meta property="og:url" content="https://gitsirop.github.io/premium-watches-case-study/">
+  <meta property="og:image" content="https://gitsirop.github.io/premium-watches-case-study/assets/images/desktop-overview.webp">
+  <meta property="og:image:alt" content="Интерактивная концептуальная 3D-презентация механических часов Premium Watches">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Premium Watches — Case Study">
+  <meta name="twitter:description" content="Интерактивная 3D-презентация механических часов. Концепция, Three.js, анимация и оптимизация.">
+  <meta name="twitter:image" content="https://gitsirop.github.io/premium-watches-case-study/assets/images/desktop-overview.webp">
+  <meta name="twitter:image:alt" content="Интерактивная концептуальная 3D-презентация механических часов Premium Watches">
+  <title>Premium Watches — время, собранное в коде | Case Study</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Premium Watches — Interactive 3D Web Experience",
+    "description": "Независимый концептуальный case study о создании интерактивной 3D-презентации механических часов с процедурной моделью на Three.js.",
+    "inLanguage": "ru",
+    "url": "https://gitsirop.github.io/premium-watches-case-study/",
+    "isBasedOn": "https://gitsirop.github.io/premium-watches-portfolio/",
+    "keywords": ["Three.js", "3D web experience", "frontend", "GSAP", "ScrollTrigger", "case study"]
+  }
+  </script>
+  <link rel="stylesheet" href="css/case.css">
+  <script src="js/case.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Premium Watches — к началу страницы">PREMIUM <span>WATCHES</span></a>
+    <nav class="desktop-nav" aria-label="Навигация по кейсу">
+      <a href="#concept">Концепция</a>
+      <a href="#experience">Опыт</a>
+      <a href="#development">Разработка</a>
+      <a href="#results">Результаты</a>
+    </nav>
+    <a class="header-cta" href="https://gitsirop.github.io/premium-watches-portfolio/" target="_blank" rel="noopener noreferrer">Открыть проект <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню"><span></span><span></span></button>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Мобильная навигация" hidden>
+    <a href="#concept">Концепция</a><a href="#experience">Опыт</a><a href="#development">Разработка</a><a href="#results">Результаты</a>
+    <a href="https://gitsirop.github.io/premium-watches-portfolio/" target="_blank" rel="noopener noreferrer">Открыть проект ↗</a>
+  </nav>
+
+  <main id="content">
+    <section class="hero section-dark" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> CASE STUDY / 001 <span class="eyebrow-year">2026</span></p>
+        <h1 id="hero-title">Время,<br><em>собранное</em><br>в коде.</h1>
+        <p class="hero-lead">Premium Watches — концептуальная цифровая презентация механических часов, в которой центральную роль играет процедурная 3D-модель и управляемое прокруткой повествование.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="https://gitsirop.github.io/premium-watches-portfolio/" target="_blank" rel="noopener noreferrer">Смотреть сайт <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#concept">Изучить кейс <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-note">Independent concept project · Не коммерческий продукт</p>
+      </div>
+      <figure class="hero-visual reveal reveal-delay">
+        <div class="hero-visual-frame">
+          <img src="assets/images/desktop-overview.webp" alt="Первый экран Premium Watches: серебристые механические часы с изумрудным циферблатом" width="1536" height="864" fetchpriority="high">
+          <span class="visual-index">01 — 06</span>
+          <span class="visual-caption">THE OBJECT / FRONT VIEW</span>
+        </div>
+        <div class="hero-side-note"><span>01</span><span>Процедурная 3D-модель</span><span class="side-note-rule"></span><span>02</span><span>Шесть связанных сцен</span></div>
+      </figure>
+      <div class="hero-bottomline"><span>DESIGN × CODE × MOTION</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="facts-strip" aria-label="Кратко о проекте">
+      <div class="fact"><span class="fact-value">06</span><span class="fact-label">сцен презентации</span></div>
+      <div class="fact"><span class="fact-value">1–2</span><span class="fact-label">недели разработки</span></div>
+      <div class="fact"><span class="fact-value">3D</span><span class="fact-label">модель из кода</span></div>
+      <div class="fact"><span class="fact-value">2026</span><span class="fact-label">концептуальный проект</span></div>
+    </section>
+
+    <section class="intro-section section-paper" id="concept">
+      <div class="section-kicker reveal"><span>01 / OVERVIEW</span><span>ЗАМЫСЕЛ И ЗАДАЧА</span></div>
+      <div class="intro-grid">
+        <h2 class="display-title reveal">Не просто<br><em>показать</em> часы.<br>Дать их изучить.</h2>
+        <div class="intro-text reveal reveal-delay">
+          <p class="lead-text">Я начал этот проект, чтобы заложить основу портфолио и показать, как могу сочетать frontend-разработку с выразительным визуальным дизайном.</p>
+          <p>Вместо привычной страницы с карточками и характеристиками я выбрал формат интерактивной презентации. Посетитель постепенно знакомится с объектом: рассматривает его с разных сторон, видит конструкцию, наблюдает разборку и изучает отдельные элементы.</p>
+          <p>Я хотел соединить выразительную визуальную подачу, понятную структуру и сложную анимацию в одном цельном интерфейсе.</p>
+        </div>
+      </div>
+      <div class="concept-image reveal">
+        <img src="assets/images/desktop-overview.webp" alt="Полноэкранный вид первой сцены презентации Premium Watches" width="1536" height="864" loading="lazy" decoding="async">
+        <div class="image-label"><span>THE FIRST IMPRESSION</span><span>01 / 06</span></div>
+      </div>
+      <div class="project-meta-grid">
+        <div><span class="meta-label">ФОРМАТ</span><strong>Conceptual 3D web experience</strong></div>
+        <div><span class="meta-label">РОЛЬ</span><strong>Я отвечал за концепцию, визуальное направление и продуктовые решения.</strong></div>
+        <div><span class="meta-label">СРОК</span><strong>Приблизительно 1–2 недели</strong></div>
+        <div><span class="meta-label">ФОКУС</span><strong>Frontend · 3D · Motion design</strong></div>
+      </div>
+    </section>
+
+    <section class="experience-section section-dark" id="experience">
+      <div class="section-kicker section-kicker-light reveal"><span>02 / EXPERIENCE</span><span>ШЕСТЬ СЦЕН — ОДНА ИСТОРИЯ</span></div>
+      <div class="section-heading-row reveal">
+        <h2 class="display-title light-title">Прокрутка<br><em>становится</em><br>интерфейсом.</h2>
+        <p class="heading-aside">Я разделил презентацию на шесть глав. Между ними 3D-объект меняет положение и состояние синхронно с прокруткой, а текст помогает мне последовательно раскрыть конструкцию.</p>
+      </div>
+      <div class="scene-grid">
+        <article class="scene-card scene-card-large reveal">
+          <button class="image-button" type="button" data-lightbox="assets/images/desktop-overview.webp" data-alt="Сцена 01 — фронтальный вид часов с изумрудным циферблатом">
+            <img src="assets/images/desktop-overview.webp" alt="Фронтальный вид часов с изумрудным циферблатом" width="1536" height="864" loading="lazy" decoding="async">
+            <span class="image-open">Увеличить ↗</span>
+          </button>
+          <div class="scene-caption"><span class="scene-number">01</span><div><h3>Обещание</h3><p>Первое знакомство с объектом, его пропорциями и визуальным характером.</p></div><span class="scene-tag">INTRO</span></div>
+        </article>
+        <article class="scene-card reveal">
+          <button class="image-button" type="button" data-lightbox="assets/images/desktop-exploded.webp" data-alt="Сцена 03 — разобранная модель часов и подписи к компонентам">
+            <img src="assets/images/desktop-exploded.webp" alt="Разобранная модель часов с выведенными подписями компонентов" width="1536" height="864" loading="lazy" decoding="async">
+            <span class="image-open">Увеличить ↗</span>
+          </button>
+          <div class="scene-caption"><span class="scene-number">03</span><div><h3>Конструкция</h3><p>Компоненты расходятся в пространстве, открывая внутреннюю структуру модели.</p></div><span class="scene-tag">EXPLODED VIEW</span></div>
+        </article>
+        <article class="scene-card reveal">
+          <button class="image-button" type="button" data-lightbox="assets/images/desktop-rear.webp" data-alt="Сцена 04 — задняя крышка часов и корпус">
+            <img src="assets/images/desktop-rear.webp" alt="Задняя крышка механических часов и серебристый корпус" width="1536" height="864" loading="lazy" decoding="async">
+            <span class="image-open">Увеличить ↗</span>
+          </button>
+          <div class="scene-caption"><span class="scene-number">04</span><div><h3>Задняя крышка</h3><p>Отдельный ракурс показывает обратную сторону и визуальную идею автоматического ротора.</p></div><span class="scene-tag">CASEBACK</span></div>
+        </article>
+      </div>
+      <div class="remaining-scenes reveal">
+        <span class="remaining-label">ОСТАЛЬНЫЕ ГЛАВЫ</span>
+        <div><span>02</span><strong>Мастерство</strong><small>Детали и отделка</small></div>
+        <div><span>05</span><strong>Надёжность</strong><small>Материалы и защита</small></div>
+        <div><span>06</span><strong>Наследие</strong><small>Финальная сцена</small></div>
+      </div>
+    </section>
+
+    <section class="film-section section-paper">
+      <div class="section-kicker reveal"><span>03 / MOTION STUDY</span><span>ДВИЖЕНИЕ ВМЕСТО СТАТИЧНОЙ КАРТИНКИ</span></div>
+      <div class="film-heading reveal"><h2 class="display-title">Объект раскрывается<br><em>в движении.</em></h2><p>В этой записи я показываю переходы между сценами, движение модели и интерактивную разборку. Я сжал видео для быстрой загрузки; воспроизведение начинается по запросу.</p></div>
+      <figure class="film-frame reveal">
+        <video controls playsinline preload="metadata" poster="assets/images/video-poster.jpg" aria-label="Демонстрация работы сайта Premium Watches">
+          <source src="assets/video/project-preview.mp4" type="video/mp4">
+          Ваш браузер не поддерживает встроенное видео.
+        </video>
+        <figcaption><span>PROJECT WALKTHROUGH</span><span>24 SEC · 1920 × 1080 SOURCE</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="mobile-section section-mist">
+      <div class="section-kicker reveal"><span>04 / RESPONSIVE DESIGN</span><span>DESKTOP & MOBILE</span></div>
+      <div class="section-heading-row mobile-heading reveal"><h2 class="display-title">Другая форма.<br><em>Тот же опыт.</em></h2><p class="heading-aside">Для узких экранов я перестроил композицию: модель занимает верхнюю область, а текстовые блоки располагаются ниже. Так я сохранил структуру презентации и сделал вертикальный просмотр удобнее.</p></div>
+      <div class="mobile-gallery">
+        <figure class="phone-shot reveal"><button class="image-button" type="button" data-lightbox="assets/images/mobile-overview.webp" data-alt="Мобильная версия — первая сцена"><img src="assets/images/mobile-overview.webp" alt="Мобильный экран Premium Watches с часами и заголовком" width="722" height="1536" loading="lazy" decoding="async"><span class="image-open">Увеличить ↗</span></button><figcaption><span>01 / OVERVIEW</span><span>МОБИЛЬНАЯ КОМПОЗИЦИЯ</span></figcaption></figure>
+        <figure class="phone-shot phone-shot-offset reveal reveal-delay"><button class="image-button" type="button" data-lightbox="assets/images/mobile-exploded.webp" data-alt="Мобильная версия — разборка компонентов"><img src="assets/images/mobile-exploded.webp" alt="Мобильная сцена с разобранной моделью часов и подписями деталей" width="722" height="1536" loading="lazy" decoding="async"><span class="image-open">Увеличить ↗</span></button><figcaption><span>03 / EXPLODED VIEW</span><span>ПОДПИСИ К КОМПОНЕНТАМ</span></figcaption></figure>
+        <figure class="phone-shot reveal"><button class="image-button" type="button" data-lightbox="assets/images/mobile-rear.webp" data-alt="Мобильная версия — задняя крышка"><img src="assets/images/mobile-rear.webp" alt="Мобильная сцена задней крышки часов" width="722" height="1536" loading="lazy" decoding="async"><span class="image-open">Увеличить ↗</span></button><figcaption><span>04 / CASEBACK</span><span>ОБРАТНАЯ СТОРОНА</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="development-section section-dark" id="development">
+      <div class="section-kicker section-kicker-light reveal"><span>05 / UNDER THE SURFACE</span><span>КАК ЭТО СОБРАНО</span></div>
+      <div class="section-heading-row reveal"><h2 class="display-title light-title">В основе —<br><em>код и геометрия.</em></h2><p class="heading-aside">Я не использовал готовый видеоролик или импортированную 3D-сцену: модель формируется непосредственно в JavaScript с помощью Three.js.</p></div>
+      <div class="dev-feature">
+        <div class="dev-feature-visual reveal">
+          <div class="model-orbit orbit-one"></div><div class="model-orbit orbit-two"></div>
+          <div class="model-dial"><span class="dial-center"></span><i class="hand hand-hour"></i><i class="hand hand-minute"></i><i class="hand hand-second"></i><b class="dial-marker m1"></b><b class="dial-marker m2"></b><b class="dial-marker m3"></b><b class="dial-marker m4"></b><b class="dial-marker m5"></b><b class="dial-marker m6"></b></div>
+          <span class="orbit-label orbit-label-top">PROCEDURAL GEOMETRY</span><span class="orbit-label orbit-label-bottom">THREE.JS / WEBGL 2</span>
+        </div>
+        <div class="dev-feature-copy reveal reveal-delay"><span class="micro-label">THE CENTRAL OBJECT</span><h3>Одна модель —<br>много состояний.</h3><p>Я собираю корпус, браслет, циферблат, стрелки и другие элементы из геометрии и материалов, создаваемых в коде. Такой подход позволяет мне управлять положением компонентов, их внешним видом и переходами между состояниями.</p><p>В сцене разборки я перемещаю те же элементы в пространстве. Поэтому посетитель видит не смену готовых картинок, а трансформацию единого объекта.</p></div>
+      </div>
+      <div class="workflow reveal" aria-label="Схема работы анимационной системы">
+        <div class="workflow-step"><span>01</span><strong>Scroll</strong><small>Прокрутка страницы</small></div><i aria-hidden="true">→</i>
+        <div class="workflow-step"><span>02</span><strong>GSAP + ScrollTrigger</strong><small>Прогресс и таймлайны</small></div><i aria-hidden="true">→</i>
+        <div class="workflow-step"><span>03</span><strong>Three.js</strong><small>Трансформация модели</small></div><i aria-hidden="true">→</i>
+        <div class="workflow-step"><span>04</span><strong>WebGL 2</strong><small>Отрисовка сцены</small></div>
+      </div>
+      <div class="stack-block reveal"><div><span class="micro-label">TECH STACK</span><h3>Инструменты проекта</h3></div><div class="stack-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Three.js 0.187</span><span>GSAP 3.15</span><span>ScrollTrigger</span><span>Lenis 1.3</span><span>WebGL 2</span></div></div>
+    </section>
+
+    <section class="decisions-section section-paper">
+      <div class="section-kicker reveal"><span>06 / PROCESS & DECISIONS</span><span>ОТ ИДЕИ К САМОСТОЯТЕЛЬНОМУ ОБРАЗУ</span></div>
+      <div class="decisions-grid">
+        <h2 class="display-title reveal">Сложности<br>стали частью<br><em>процесса.</em></h2>
+        <div class="decision-list">
+          <article class="decision-item reveal"><span>01 / VISUAL QUALITY</span><h3>Свет, материалы и ощущение объёма</h3><p>Сложнее всего мне было настроить свет, тени и материалы: я добивался выразительного металлического корпуса и читаемости деталей, не перегружая сцену.</p></article>
+          <article class="decision-item reveal"><span>02 / INDEPENDENT IDENTITY</span><h3>Пересмотр первоначального направления</h3><p>В середине разработки я решил отказаться от исходной брендовой отсылки. Концепция была переработана в самостоятельную презентацию без чужих торговых марок и фирменных обозначений.</p></article>
+          <article class="decision-item reveal"><span>03 / PERFORMANCE</span><h3>Баланс между качеством и скоростью</h3><p>После первых Lighthouse-тестов я провёл несколько итераций оптимизации. Я стремился уменьшить графическую нагрузку и лишние пересчёты, сохранив ключевой визуальный опыт.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="role-section section-mist">
+      <div class="section-kicker reveal"><span>07 / MY ROLE</span><span>ЧЕЛОВЕК ЗАДАЁТ НАПРАВЛЕНИЕ</span></div>
+      <div class="role-grid">
+        <h2 class="display-title reveal">Идея, решения,<br><em>контроль.</em></h2>
+        <div class="role-copy reveal reveal-delay"><p class="lead-text">Я отвечал за концепцию, дизайн и руководство процессом разработки.</p><p>Я определял направление проекта, формулировал задачи, выбирал визуальные решения, оценивал промежуточный результат и задавал следующие итерации. Для реализации идей и разбора технических задач я привлекал ИИ-инструменты.</p><p>В работе я использовал ChatGPT 6 Luna и Claude Sonnet 5.6. Это AI-assisted workflow: ИИ помогал мне воплощать идеи в код и разбирать технические задачи, а постановка задач, художественное направление и проверка результата оставались под моим контролем.</p><div class="role-tags"><span>CONCEPT DIRECTION</span><span>ART DIRECTION</span><span>ITERATION</span><span>QUALITY REVIEW</span></div></div>
+      </div>
+    </section>
+
+    <section class="results-section section-dark" id="results">
+      <div class="section-kicker section-kicker-light reveal"><span>08 / PERFORMANCE & SEO</span><span>ИЗМЕРИМЫЙ РЕЗУЛЬТАТ</span></div>
+      <div class="section-heading-row reveal"><h2 class="display-title light-title">Не только<br><em>визуальный</em><br>результат.</h2><p class="heading-aside">После завершения визуальной части я провёл Lighthouse-аудит. Затем я оптимизировал загрузку ресурсов, графическую нагрузку и отдельные участки структуры страницы.</p></div>
+      <div class="scoreboard reveal">
+        <div class="scoreboard-head"><span>LIGHTHOUSE SCORES</span><span>BASELINE → LATEST</span></div>
+        <div class="score-row"><div class="score-name">Performance <small>Mobile</small></div><div class="score-track"><span style="--from:53%;--to:60%"></span></div><div class="score-values"><b>53</b><i>→</i><b class="score-current">60</b></div><span class="score-delta">+7</span></div>
+        <div class="score-row"><div class="score-name">Performance <small>Desktop</small></div><div class="score-track"><span style="--from:58%;--to:58%"></span></div><div class="score-values"><b>58</b><i>→</i><b class="score-current">58</b></div><span class="score-delta neutral">±0</span></div>
+        <div class="score-row"><div class="score-name">SEO <small>Overall</small></div><div class="score-track"><span style="--from:60%;--to:63%"></span></div><div class="score-values"><b>60</b><i>→</i><b class="score-current">63</b></div><span class="score-delta">+3</span></div>
+        <div class="score-notes"><div><span class="score-dot green"></span> Accessibility <strong>100</strong></div><div><span class="score-dot green"></span> Best Practices <strong>100</strong></div><div><span class="score-dot green"></span> Agentic Browsing <strong>2/2</strong></div></div>
+      </div>
+      <div class="audit-caption reveal"><p>Я сравниваю первый аудит с последними результатами, которые получил после оптимизации. Performance: Mobile 53 → 60, Desktop 58 → 58. Accessibility и Best Practices в последнем тесте — 100 баллов.</p><p>SEO — 63 балла. Я намеренно оставил директиву noindex на основном сайте Premium Watches: это независимая демонстрационная концепция, которую я не планирую индексировать.</p></div>
+      <div class="audit-details reveal"><div><span class="micro-label">ЧТО ПОКАЗАЛ ПЕРВЫЙ АУДИТ</span><ul><li>Заметная нагрузка на основной поток</li><li>Неиспользуемый JavaScript</li><li>Блокирующие запросы при первоначальной отрисовке</li><li>Принудительные пересчёты компоновки</li><li>Неоптимальный срок хранения кэша</li></ul></div><div><span class="micro-label">ЧТО Я ИЗМЕНИЛ</span><ul><li>Снизил плотность пикселей WebGL</li><li>Уменьшил процедурные текстуры и карты теней</li><li>Сократил повторные измерения DOM</li><li>Оптимизировал загрузку шрифтов</li><li>Уточнил метаданные и индексирующие директивы</li></ul></div></div>
+      <div class="score-footnote">Lighthouse — лабораторный тест. Результаты могут меняться в зависимости от устройства, сети и условий запуска. Визуализация показывает сообщённые баллы, а не гарантирует идентичный результат при каждом повторном запуске.</div>
+    </section>
+
+    <section class="outcome-section section-paper">
+      <div class="section-kicker reveal"><span>09 / OUTCOME</span><span>ЧТО ДАЛ ПРОЕКТ</span></div>
+      <div class="outcome-grid"><h2 class="display-title reveal">От концепции<br><em>до опыта.</em></h2><div class="outcome-copy reveal reveal-delay"><p class="lead-text">Создавая Premium Watches, я на практике исследовал, как соединить frontend, процедурную 3D-графику и анимацию в одной веб-презентации.</p><p>Для меня главный результат — не только готовая страница. Я получил практический опыт работы с Three.js, синхронизации сцен с прокруткой, настройки визуального качества и оптимизации ресурсоёмкого интерфейса.</p><p>Теперь я хочу использовать полученный опыт в новых проектах и постепенно собрать из отдельных работ полноценное портфолио.</p></div></div>
+      <div class="final-visual reveal"><img src="assets/images/desktop-rear.webp" alt="Финальный вид задней крышки часов в презентации" width="1536" height="864" loading="lazy" decoding="async"><div class="final-overlay"><span>PREMIUM WATCHES</span><strong>Designed to be explored.</strong><a href="https://gitsirop.github.io/premium-watches-portfolio/" target="_blank" rel="noopener noreferrer">Открыть интерактивную презентацию ↗</a></div></div>
+    </section>
+
+    <section class="next-project section-dark">
+      <p class="eyebrow reveal"><span class="eyebrow-line"></span> END OF CASE STUDY</p>
+      <h2 class="display-title light-title reveal">Продолжение<br><em>следует.</em></h2>
+      <p class="next-copy reveal">Я рассматриваю этот проект как одну из первых глав своего портфолио. В следующих работах хочу развивать тот же подход: точный визуальный язык, продуманный интерфейс и технологии, которые помогают рассказывать историю продукта.</p>
+      <div class="next-actions reveal"><a class="button button-light" href="https://gitsirop.github.io/premium-watches-portfolio/" target="_blank" rel="noopener noreferrer">Перейти к проекту ↗</a><a class="text-link" href="https://github.com/gitsirop/premium-watches-portfolio" target="_blank" rel="noopener noreferrer">Исходный репозиторий ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-dark">
+    <a class="wordmark" href="#top">PREMIUM <span>WATCHES</span></a>
+    <p>Мой независимый концептуальный проект · 2026</p>
+    <div><a href="https://gitsirop.github.io/premium-watches-portfolio/" target="_blank" rel="noopener noreferrer">Live experience ↗</a><a href="https://github.com/gitsirop/premium-watches-portfolio" target="_blank" rel="noopener noreferrer">Source project ↗</a></div>
+    <small>Концептуальная презентация. Изображённые часы не являются реальным коммерческим продуктом и не связаны с каким-либо часовым брендом.</small>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр изображения">
+    <button class="lightbox-close" type="button" aria-label="Закрыть изображение">×</button>
+    <img alt="Увеличенное изображение проекта">
+    <p class="lightbox-caption"></p>
+  </dialog>
+</body>
+</html>
